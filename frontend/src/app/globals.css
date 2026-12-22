@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --portal-primary: #1a54eb;
+  --portal-light-blue: #e1efff;
+  --portal-white: #ffffff;
+  --portal-dark-text: #071c26;
+  --portal-workspace: #f5f8fc;
+  --portal-border: #dce5f0;
+}
+
+body {
+  background-color: var(--portal-workspace);
+  color: var(--portal-dark-text);
+  font-family: "DM Sans", "Lato", "Segoe UI", system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+
+:focus-visible {
+  outline: 2px solid var(--portal-primary);
+  outline-offset: 2px;
+}
+
+.font-card-en {
+  font-family: "DM Sans", "Lato", Arial, sans-serif;
+}
+
+.font-card-hi {
+  font-family: "Noto Sans Devanagari", "Nirmala UI", "Mangal", sans-serif;
+}
+
+.font-card-gu {
+  font-family: "Noto Sans Gujarati", "Nirmala UI", "Shruti", sans-serif;
+}
+
+@media print {
+  html,
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only-root {
+    display: block !important;
+    position: static !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #ffffff !important;
+  }
+
+  .paper-sheet {
+    box-shadow: none !important;
+    border: none !important;
+    margin: 0 !important;
+    page-break-after: always;
+    break-after: page;
+  }
+
+  .paper-sheet:last-child {
+    page-break-after: auto;
+    break-after: auto;
+  }
+}
